@@ -56,7 +56,7 @@ Mobile phones generally have some very reasonable screens, until you start using
 |------------|-----------|---------|
 | Moderator | delete inappropriate content | I can maintain the rules and regulation of the website |
 | Moderator | block any person | he/she can’t violate the website’s environment |
-### 3.2 Nonfunctional Requirement
+### 3.2 Nonfunctional Requirements
 Performance Requirements:
 - Performance of the system should be fast and accurate.
 - System shall handle expected and unexpected errors.
