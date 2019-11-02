@@ -44,18 +44,46 @@ Mobile phones generally have some very reasonable screens, until you start using
 
 | As a User | I want to | So that |
 |---------|---------|-------|
-| Event poster | sign in/sign up to the website | I can post about the upcoming event in my institution |
-| Event poster | pin the location of the event | One can easily find the location |
-| Event poster | set the category of the event, name of my institution | One can easily find the topic and institution he/she finding for |
-| Registered user | comment below a post about my query | I can have discussion about my query |
-| Normal user | find the update without signing up/signing in |	I don’t need to register to the website |
-| Normal user |	search about my requirement on the search option | I don’t need to go through all the other unnecessary events |
-
+| 1.Event poster | sign in/sign up to the website | I can post about the upcoming event in my institution |
+| 2.Event poster | pin the location of the event | One can easily find the location |
+| 3.Event poster | set the category of the event, name of my institution | One can easily find the topic and institution he/she finding for |
+| 4.Registered user | comment below a post about my query | I can have discussion about my query |
+| 5.Normal user | find the update without signing up/signing in |	I don’t need to register to the website |
+| 6.Normal user |	search about my requirement on the search option | I don’t need to go through all the other unnecessary events |
 
 | As a Admin | I want to | So that |
 |------------|-----------|---------|
-| Moderator | delete inappropriate content | I can maintain the rules and regulation of the website |
-| Moderator | block any person | he/she can’t violate the website’s environment |
+| 7.Moderator | delete inappropriate content | I can maintain the rules and regulation of the website |
+| 8.Moderator | block any person | he/she can’t violate the website’s environment |
+
+## Confirmation
+| Serial no. | Success | Failure |
+|------------|---------|---------|
+|1|valid user signed in and refer to home page  a)“Remember me” ticked-automatic login next time b)“Remember me” not ticked – force login next time|display message: a)“Email address in wrong format” b)“Incorrect user name, please try again” c)“Incorrect password, please try again” d)“Service unavailable,please try again later”|
+|2|Valid location on the map will a)show location to the place b)distance of the place|Display message: a)insert valid location and try again|
+|3|Successful added category a)will be showed right under the post b)post will be found depending on the category type|If the category is not set a)it will prevent user from posting until the category is set|
+|4|Signed in member will be able to a)comment b)edit comment c)delete comment|Unsigned member will be asked to a)register on the site b)sign in for being able to comment|
+|5|User with active internet will be redirected to the homepage a)will see all the current post|User with de-active internet will be told to a)check the internet connection|
+|6|User with valid search category a)will be able to see all the same categorized searched post|User with invalid search category a)will be told searched category not found|
+|7|Valid moderator signed in and refer to the homepage a)can see any post b)can see information of any registered user c)can delete inappropriate post|display message: a)“Email address in wrong format” b)“Incorrect user name, please try again” c)“Incorrect password, please try again” d)“Service unavailable,please try again later”|
+|8|Valid moderator signed in and refer to the homepage a)can block any past moderator or current or old user|Display message: a)“Email address in wrong format” b)“Incorrect user name, please try again” c)“Incorrect password, please try again” d)“Service unavailable – please try again later”
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
 ### 3.2 Nonfunctional Requirements
 Performance Requirements:
 - Performance of the system should be fast and accurate.
