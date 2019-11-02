@@ -6,8 +6,8 @@ Date/Location: 30-October-2019 at 11:30am in Gallery, NSU.
 * Everyone should be able to use git, github wiki’s, Trello, Slack.
 
 ## Decisions Needed
-* Decision about the programming language that the team will use in the project.
-* Decision about the programming language that our team will use in the project and its python. Decision about the tools/frameworks (for implementation purposes) that our team will use in the project. As we are going to build a responsive web application, our application will able to run on any operating system and device that supports HTML5, CSS3, Bootstrap, Django(framework), Atom(editor) etc.
+* Decision about the programming language that the team will use in the project is Python.
+* Decision about the tools/frameworks (for implementation purposes) that our team will use in the project. As we are going to build a responsive web application, our application will able to run on any operating system and device that supports HTML5, CSS3, Bootstrap, Django(framework), Atom(editor) etc.
 
 ## General Items
 * Need a Trello board created for this project and team. Actions and other details will be posted there. Columns used need to be decided. Someone needs to create and invite other team members.
