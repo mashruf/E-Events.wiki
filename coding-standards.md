@@ -1,3 +1,4 @@
+We will use PEP-8 as our coding standard.
 For Python code style follow PEP 8 plus the guidelines below.
 
 1.Guide to Python from Hitchhiker’s
