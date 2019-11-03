@@ -1,5 +1,5 @@
 We will use PEP-8 as our coding standard.
-For Python code style follow PEP 8 plus the guidelines below.
+https://www.datacamp.com/community/tutorials/pep8-tutorial-python-code?fbclid=IwAR2YGby2I0K10dsGHUqUZAuOv_XiENMuCOBb6KQlomnvUXPZy1Y4c07HK4o
 
 1.Guide to Python from Hitchhiker’s
 2.Google Python Style Guide
