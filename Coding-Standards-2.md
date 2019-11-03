@@ -1,6 +1,8 @@
 Python coding standards:
 
 For Python code style follow PEP 8 plus the guidelines below.
+we will use PEP-8 as our coding standard
+https://www.datacamp.com/community/tutorials/pep8-tutorial-python-code
 1.Guide to Python from Hitchhiker’s
 2.Google Python Style Guide
 
