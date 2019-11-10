@@ -14,8 +14,8 @@ Decision about the programming language that our team will use in the project an
 
 | Actions | Allocated team member(s) | Deadline |
 |------------|-----------|---------|
-| 1. Layout Design & Responsive Design | MA, MM | 13/11/2019 |
-| 2. Database Design | SM, EH | 13/11/2019 |
+| 1. Coding Standards | SM, EH | 03/10/2019 |
+| 2. Documentation tool | MA | 03/10/2019 |
 
 
 
