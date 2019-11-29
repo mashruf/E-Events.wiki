@@ -1,50 +1,40 @@
-# Documentation Tool
+# Pydoc
 
-We will use Sphinx as a Documentation tool/generator for python in our project.
+The pydoc module automatically generates documentation from Python modules. The documentation can be presented as pages of text on the console, served to a Web browser, or saved to HTML files.
 
-## Sphinx
+For modules, classes, functions and methods, the displayed documentation is derived from the docstring (i.e. the doc attribute) of the object, and recursively of its documentable members. If there is no docstring, pydoc tries to obtain a description from the block of comment lines just above the definition of the class, function or method in the source file, or at the top of the module.
 
-Sphinx is a tool that makes it easy to create intelligent and beautiful documentation.
-Its for python documentation tool and it has excellent facilities for the documentation of software projects in a range of languages. The following features should be highlighted: 
+Pydoc module in Python can be used to generate documentation in the form of html pages or even on the console
 
-1. Output formats: HTML (including Windows HTML Help), LaTeX (for printable PDF versions), ePub, Texinfo, manual pages, plain text.
+<pre>python -m pydoc</pre>
 
-2. Extensive cross-references: semantic markup and automatic links for functions, classes, citations, glossary terms and similar pieces of information.
+This command gives options like view the pydoc for a file, -k search for different libraries, -p allows to open a page in web browser to view python packages, -g provides a graphical interface for looking documentation, -w writes an html output. Below are the sample commands that you can fire for testing.
 
-3. Hierarchical structure: easy definition of a document tree, with automatic links to siblings, parents and children
+<pre>python -m pydoc yourpythonfile
+python -m pydoc -k ftplib
+python -m pydoc -p 314
+python -m pydoc -w file</pre>
 
-4. Automatic indices: general index as well as a language-specific module indices.
+We have created two sample files in a directory file1.py and file2.py which has a simple code with a single line of comment.
 
-5. Code handling: automatic highlighting using the pygments ighlighter.
+<pre>def f2m(ft):
+    """ Return the number of meters eq to feet """
+    return 0.30 * ft</pre>
 
-6. Extensions: automatic testing of code snippets, inclusion of docstrings from Python modules (API docs) and more.
- 
-7. Contributed extensions: more than 50 extensions contributed by user in a second repository; most of them installable from PyPI
+One way to see the comment of the files is to simply write below in the same file and you can run python file.py and it would show the comments.
 
+<pre>help(f2m)</pre>
 
-Sphinx uses reStructuredText as its markup language, and many of its strengths come from the power and straightforwardness of reStructuredText and its parsing and translating suite, the Docutils.
+Other way to see this is to write the command
 
-## Contents of Sphinx 
+<pre>python -m pydoc file1</pre>
 
-•  Setting up the documentation sources 
+One more way to see the comments in an html page by typing this command and exporting it to html
 
-•  Defining document structure 
+<pre>python -m pydoc -w <dir></pre>
 
-•  Adding content 
+If you have multiple python files and if you want to generate HTML into separate folder then simple shell commands can do the job. Below code generates a folder 'htmldocs' and then generates html and moves them to this new folder. If you open any one at the right hand top corner you can see index option through which you can navigate through other pages.
 
-•  Running the build 
-
-•  Documenting objects 
-
-•  Basic configuration 
-
-•  Autodoc 
-
-•  Intersphinx 
-
-•  More topics 
-
-Please follow the link given below.
-[Sphinx](http://www.sphinx-doc.org/en/master/)
-
-
+<pre>mkdir -p htmldocs
+pydoc -w `find . -name '*.py'`
+mv *.html htmldocs</pre>
