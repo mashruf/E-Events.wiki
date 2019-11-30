@@ -1,5 +1,10 @@
-<pre># Method for Prime Number Checking
+<pre># created on 28 November,2019
+# @author:mashruf
+
+
+# Method to find prime number
 def prime_number_checking(number):
+
     # Prime number is always greater than 1
     if number > 1:
         for i in range(2, number):
@@ -20,14 +25,14 @@ def prime_number_checking(number):
 
 # Method to find maximum
 # in arr[] of size n
-def maximum_value(array, n):
+def maximum_value(array, arr_length):
     # Initialize maximum element
     maximum = array[0]
 
     # Traverse array elements from second
     # and compare every element with
     # current max
-    for i in range(1, n):
+    for i in range(1, arr_length):
         if arr[i] > maximum:
             maximum = arr[i]
     return maximum
@@ -38,9 +43,10 @@ num = int(input("Enter any number: "))
 print(prime_number_checking(num))
 
 
-#Driver Code for Maximum Number
+# Driver Code for Maximum Number
 arr = [10, 324, 45, 90, 9808]
-n = len(arr)
-Ans = maximum_value(arr, n)
+length_arr = len(arr)
+Ans = maximum_value(arr, length_arr)
 print("Largest in given array is", Ans)
+
 </pre>
