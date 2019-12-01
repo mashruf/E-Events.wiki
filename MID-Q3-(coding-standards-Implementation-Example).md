@@ -1,8 +1,11 @@
-<pre># created on 28 November,2019
+<pre>
+# created on 28 November,2019
 # @author:mashruf
 
 
-# Method to find prime number
+# Method to find
+# whether the number
+# prime or not
 def prime_number_checking(number):
 
     # Prime number is always greater than 1
@@ -33,8 +36,9 @@ def maximum_value(array, arr_length):
     # and compare every element with
     # current max
     for i in range(1, arr_length):
-        if arr[i] > maximum:
-            maximum = arr[i]
+        if array[i] > maximum:
+            maximum = array[i]
+
     return maximum
 
 
@@ -48,5 +52,4 @@ arr = [10, 324, 45, 90, 9808]
 length_arr = len(arr)
 Ans = maximum_value(arr, length_arr)
 print("Largest in given array is", Ans)
-
 </pre>
