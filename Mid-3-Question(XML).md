@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<pre><?xml version="1.0" encoding="UTF-8"?>
 <prime_number_and_maximum_value>
   <prime_number_checking parameter="number">
     <if >
@@ -36,3 +36,4 @@
     </return>
   </maximum_value>
 </prime_number_and_maximum_value>
+</pre>
