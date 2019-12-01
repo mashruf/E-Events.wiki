@@ -27,7 +27,7 @@ def prime_number_checking(number):
 
 
 # Method to find maximum
-# in arr[] of size n
+# in array[] of size arr_length
 def maximum_value(array, arr_length):
     # Initialize maximum element
     maximum = array[0]
