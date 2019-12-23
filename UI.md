@@ -1,13 +1,18 @@
-## Home Page![Home page](https://user-images.githubusercontent.com/50927464/68950155-ca3b2380-07e5-11ea-9e1e-d2170054dce2.png)
+## Home Page
+(https://user-images.githubusercontent.com/57126907/71350217-0870f300-259b-11ea-91c4-40f0a90bad23.png)
 
 
-## Sign Up Page ![sign up](https://user-images.githubusercontent.com/50927464/69004607-83ae0c00-0940-11ea-8beb-da1a5018295e.png)
+## Register Page 
+(https://user-images.githubusercontent.com/57126907/71350260-1f174a00-259b-11ea-999c-e3eb6714c373.png)
 
 
 
 
-## Events Thread Page ![Events Thread](https://user-images.githubusercontent.com/50927464/69004586-392c8f80-0940-11ea-8490-78f733d0d7ae.png)
+
+## Login Page
+(https://user-images.githubusercontent.com/57126907/71350292-30605680-259b-11ea-8e7f-a04a43454568.png)
 
 
-## Add Event Page ![Add Event](https://user-images.githubusercontent.com/57126907/68996020-b2839e00-08be-11ea-8e0a-2b07cea6df9e.png)
+
+
 
